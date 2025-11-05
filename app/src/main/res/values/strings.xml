@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MultiStopRouter</string>
+    <string name="start_label">Start</string>
+    <string name="via_label">Zwischenziel</string>
+    <string name="destination_label">Ziel</string>
+    <string name="mode_label">Modus</string>
+    <string name="mode_walk">Zu Fuß</string>
+    <string name="mode_drive">Auto</string>
+    <string name="mode_bike">Fahrrad</string>
+    <string name="mode_transit">ÖPNV</string>
+    <string name="no_route_found">Keine passende Route gefunden.</string>
+    <string name="missing_permission">Standortberechtigung erforderlich, um die aktuelle Position zu verwenden.</string>
+    <string name="network_error">Netzwerkfehler – bitte erneut versuchen.</string>
+    <string name="maps_key_todo">TODO: Trage deinen Google Maps API Key in local.properties unter MAPS_API_KEY ein.</string>
+    <string name="route_summary_format">%1$s • %2$s via %3$s</string>
+    <string name="route_loading">Route wird berechnet…</string>
+    <string name="route_selected_via">Zwischenstopp: %1$s</string>
+    <string name="selected_via_label">Gewählt: %1$s</string>
+</resources>
